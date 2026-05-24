@@ -54,15 +54,15 @@ try {
     $mail->isSMTP();
     $mail->Host       = 'smtp.gmail.com';
     $mail->SMTPAuth   = true;
-    $mail->Username   = 'juniormbomoh@gmail.com';      // ton compte Gmail
-    $mail->Password   = 'hizi vwem eqhb gdnv';          // mot de passe d'application Gmail
+    $mail->Username   = 'votre_email@gmail.com';         // ton compte Gmail
+    $mail->Password   = 'votre_mot_de_passe_application'; // mot de passe d'application Gmail
     $mail->SMTPSecure = 'tls';
     $mail->Port       = 587;
 
     // Destinataires
     $mail->setFrom('noreply@consulting-expro.com', 'Consulting Expro');
     $mail->addAddress($email, $name);              // client
-    $mail->addBCC('juniormbomoh@gmail.com');       // admin
+    $mail->addBCC('votre_email@gmail.com');          // admin
 
     // Contenu du mail
     $mail->isHTML(false);

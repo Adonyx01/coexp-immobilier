@@ -129,14 +129,14 @@
         $mailer = new PHPMailer(true);
         $mailer->CharSet = 'UTF-8'; 
         $mailer->isSMTP();
-        $mailer->Host = 'smtp.opsbeiaa.org';
+        $mailer->Host = 'votre_smtp_host';
         $mailer->SMTPAuth = true;
-        $mailer->Username = 'notification@opsbeiaa.org';
-        $mailer->Password = 'Sh3Xs£"b£Lb4';
+        $mailer->Username = 'votre_email@domaine.com';
+        $mailer->Password = 'votre_mot_de_passe_smtp';
         $mailer->SMTPSecure = 'ssl';
         $mailer->Port = 465;
 
-        $mailer->setFrom('notification@opsbeiaa.org', 'Rencontre Gabon');
+        $mailer->setFrom('votre_email@domaine.com', 'Rencontre Gabon');
         $mailer->addAddress($mail, $nom);
         $mailer->Subject = "Confirmation d'inscription";
         $mailer->Body = "Bonjour $nom,\n\nVotre identifiant unique est : $identifiant\nConservez-le pour vous connecter.";
